@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Tide — The Drowned Cartographer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04141a; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         background: radial-gradient(1200px 700px at 50% 40%, #0a2e3a 0%, #04141a 70%); }
+  #stage { position: relative; }
+  canvas { display: block; border-radius: 10px; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(140,220,210,.18); }
+  #hint { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+          color: #6fa8a0; font: 13px/1.4 system-ui, sans-serif; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">WASD / arrows move &nbsp;·&nbsp; SPACE sonar ping (the Warden hears it) &nbsp;·&nbsp; SHIFT sprint &nbsp;·&nbsp; click a corridor to walk there &nbsp;·&nbsp; C chalk mark &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
